@@ -1,3 +1,3 @@
 items = [1, 2]
-if not 3 in items:
+if 3 not in items:
     print(items)

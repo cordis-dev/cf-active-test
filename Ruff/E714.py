@@ -1,3 +1,3 @@
 value = None
-if not value is None:
+if value is not None:
     print(value)
