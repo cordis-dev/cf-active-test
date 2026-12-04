@@ -1,0 +1,4 @@
+SELECT DISTINCT
+    a
+FROM foo
+GROUP BY a
