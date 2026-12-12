@@ -6,6 +6,5 @@ func Test() {
 		panic("abc")
 	default:
 		select{}
-		break
 	}    
 }
