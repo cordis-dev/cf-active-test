@@ -1,0 +1,2 @@
+FROM debian:12
+ENV APP_HOME=/app APP_BIN=$APP_HOME/bin
