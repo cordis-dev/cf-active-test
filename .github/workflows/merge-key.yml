@@ -1,0 +1,11 @@
+on: push
+env: &defaults
+  MODE: release
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      <<: *defaults
+      LEVEL: debug
+    steps:
+      - run: echo test

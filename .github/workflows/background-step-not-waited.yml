@@ -1,0 +1,10 @@
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - id: server
+        run: echo "port=8080" >> "$GITHUB_OUTPUT"
+        background: true
+      - run: echo "${{ steps.server.outputs.port }}"
+      - wait: server

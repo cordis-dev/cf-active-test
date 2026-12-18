@@ -1,0 +1,10 @@
+on: push
+jobs:
+  test:
+    uses: ./.github/workflows/reusable.yml
+    permissions:
+      contents: read
+    with:
+      version: '1.0'
+    secrets:
+      token: ${{ secrets.TOKEN }}

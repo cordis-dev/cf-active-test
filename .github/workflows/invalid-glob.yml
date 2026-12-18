@@ -1,0 +1,8 @@
+on:
+  push:
+    branches: ['release/[0-9']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo test

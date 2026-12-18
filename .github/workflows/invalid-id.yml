@@ -1,0 +1,6 @@
+on: push
+jobs:
+  1test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo test

@@ -1,0 +1,8 @@
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env: &env
+      SELF: *env
+    steps:
+      - run: echo test

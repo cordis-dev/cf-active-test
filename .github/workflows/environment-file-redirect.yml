@@ -1,0 +1,6 @@
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "version=1.0" >> GITHUB_OUTPUT

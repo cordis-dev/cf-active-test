@@ -1,0 +1,10 @@
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo test

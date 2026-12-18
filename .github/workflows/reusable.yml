@@ -1,0 +1,24 @@
+on:
+  workflow_call:
+    inputs:
+      version:
+        type: string
+        required: true
+      retries:
+        type: number
+        required: false
+    secrets:
+      token:
+        required: true
+concurrency:
+  group: release
+jobs:
+  release:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$VERSION"
+        env:
+          VERSION: ${{ inputs.version }}
+          TOKEN: ${{ secrets.token }}

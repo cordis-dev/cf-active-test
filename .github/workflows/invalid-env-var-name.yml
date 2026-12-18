@@ -1,0 +1,8 @@
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      BUILD MODE: release
+    steps:
+      - run: echo test

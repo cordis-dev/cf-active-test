@@ -1,0 +1,11 @@
+on: push
+jobs:
+  test:
+    strategy:
+      matrix:
+        node: [18, 20]
+        exclude:
+          - node: 16
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ${{ matrix.node }}

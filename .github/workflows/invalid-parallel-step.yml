@@ -1,0 +1,10 @@
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - id: server
+        run: ./start-server.sh
+        background: true
+      - run: echo test
+      - cancel: serverr

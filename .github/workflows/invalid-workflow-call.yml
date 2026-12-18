@@ -1,0 +1,4 @@
+on: push
+jobs:
+  test:
+    uses: octo-org/workflows/release.yml

@@ -1,0 +1,8 @@
+on:
+  workflow_run:
+    workflows: [Nightly Release]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo test

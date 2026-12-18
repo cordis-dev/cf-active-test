@@ -1,0 +1,11 @@
+on:
+  workflow_call:
+    inputs:
+      port:
+        type: number
+        default: ':1234'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo test
